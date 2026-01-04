@@ -1,6 +1,7 @@
 "use client"
 
 import { Card } from "@/components/ui/card"
+import { User, User2, UserRound, UserCircle } from "lucide-react"
 
 const testimonials = [
   {
@@ -8,28 +9,28 @@ const testimonials = [
     role: "Senior Product Manager",
     content: "Landed 4 interviews in 2 weeks. The AI auto-apply feature alone saved me 10+ hours.",
     metric: "4 interviews in 2 weeks",
-    avatar: "🧑‍💼",
+    avatar: <UserCircle className="w-10 h-10" />, // Professional user icon
   },
   {
     name: "Marcus Johnson",
     role: "Full Stack Engineer",
     content: "Best investment I made. Job search went from overwhelming to automated. Highly recommend.",
     metric: "3 job offers in 1 month",
-    avatar: "👨‍💻",
+    avatar: <User className="w-10 h-10" />, // Professional user icon
   },
   {
     name: "Aisha Patel",
     role: "UX Designer",
     content: "The recruiter outreach feature is game-changing. Got contacted by top companies within days.",
     metric: "8 recruiter contacts",
-    avatar: "👩‍🎨",
+    avatar: <User2 className="w-10 h-10" />, // Professional user icon
   },
   {
     name: "James Williams",
     role: "Data Scientist",
     content: "The analytics dashboard helped me understand exactly what's working in my job search.",
     metric: "12% interview rate",
-    avatar: "🧬",
+    avatar: <UserRound className="w-10 h-10" />, // Professional user icon
   },
 ]
 
@@ -48,7 +49,7 @@ export function Testimonials() {
           {testimonials.map((testimonial, index) => (
             <Card key={index} className="p-6 glassmorphic border-border/20">
               <div className="flex gap-4 mb-4">
-                <div className="text-3xl">{testimonial.avatar}</div>
+                <div className="text-primary">{testimonial.avatar}</div>
                 <div>
                   <p className="font-semibold">{testimonial.name}</p>
                   <p className="text-sm text-muted-foreground">{testimonial.role}</p>
