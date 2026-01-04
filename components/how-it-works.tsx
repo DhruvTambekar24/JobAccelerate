@@ -1,6 +1,7 @@
 "use client"
 
 import { Button } from "@/components/ui/button"
+import { FileText, Search, Mail } from "lucide-react"
 
 const steps = [
   {
@@ -8,21 +9,21 @@ const steps = [
     title: "Upload Your Resume",
     description:
       "AI parses your CV, extracts skills, experience, and automatically builds your job profile with ATS optimization insights.",
-    icon: "📄",
+    icon: <FileText className="w-6 h-6" />, // Professional document/upload icon
   },
   {
     number: "02",
     title: "AI Finds & Filters Jobs Daily",
     description:
       "Our autonomous agents scan job boards (LinkedIn, Indeed, Wellfound, etc.), filter relevant opportunities based on your preferences and salary expectations.",
-    icon: "🔍",
+    icon: <Search className="w-6 h-6" />, // Professional search/find icon
   },
   {
     number: "03",
     title: "Auto-Apply & Email Recruiters",
     description:
       "AI automatically completes applications and finds recruiter emails to send personalized outreach messages on your behalf, 24/7.",
-    icon: "✉️",
+    icon: <Mail className="w-6 h-6" />, // Professional email/messaging icon
   },
 ]
 
@@ -50,7 +51,7 @@ export function HowItWorks() {
                   <div className="flex-shrink-0 w-12 h-12 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-xl font-bold text-foreground">
                     {step.number}
                   </div>
-                  <div className="text-3xl">{step.icon}</div>
+                  <div className="text-primary">{step.icon}</div>
                 </div>
                 <h3 className="text-xl font-bold mb-3">{step.title}</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">{step.description}</p>
